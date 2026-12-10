@@ -3,6 +3,11 @@
 Practical material for protecting your own devices, accounts and data — and for
 documenting what happened if someone has been using your identity.
 
+![license: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)
+![checks: read-only](https://img.shields.io/badge/checks-read--only-brightgreen)
+![deps: Dependabot](https://img.shields.io/badge/deps-dependabot-informational)
+![secrets: TruffleHog](https://img.shields.io/badge/secrets-trufflehog-informational)
+
 | Document | Use it when |
 |---|---|
 | [account-hardening.md](account-hardening.md) | Locking down email, social, bank and work logins |
@@ -13,6 +18,8 @@ documenting what happened if someone has been using your identity.
 | [local-scan.sh](local-scan.sh) | A read-only self-check of a machine you own (`sh local-scan.sh`) |
 | [lockdown.sh](lockdown.sh) | Closing inbound network access (`sh lockdown.sh`, then `--apply`) |
 | [account-lockdown.md](account-lockdown.md) | Revoking sessions, tokens and connected apps on your accounts |
+| [access-control-policy.md](access-control-policy.md) | Who may hold a key or badge, what authorises them, and what they may do |
+| [key-hierarchy.md](key-hierarchy.md) | Which key unlocks what, where it lives, rotation and compromise steps |
 
 ## Ground rules
 
