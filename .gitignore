@@ -22,6 +22,15 @@ Cargo.lock
 *tokenizer*.json
 *.npz
 
+# local secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.json
+
 perf.data
 flamegraph.svg
 *.dylib

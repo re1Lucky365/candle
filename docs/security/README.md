@@ -10,6 +10,8 @@ documenting what happened if someone has been using your identity.
 | [open-source-tools.md](open-source-tools.md) | Choosing free, open-source tools to scan, monitor or investigate |
 | [evidence-log.md](evidence-log.md) | Recording incidents so a report to an agency or platform holds up |
 | [local-scan.sh](local-scan.sh) | A read-only self-check of a machine you own (`sh local-scan.sh`) |
+| [lockdown.sh](lockdown.sh) | Closing inbound network access (`sh lockdown.sh`, then `--apply`) |
+| [account-lockdown.md](account-lockdown.md) | Revoking sessions, tokens and connected apps on your accounts |
 
 ## Ground rules
 
