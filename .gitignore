@@ -30,6 +30,7 @@ Cargo.lock
 *.key
 *.p12
 secrets.json
+threat-report-*.txt
 
 perf.data
 flamegraph.svg

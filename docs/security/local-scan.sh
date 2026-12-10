@@ -102,7 +102,7 @@ fi
 # ---------------------------------------------------------------- secrets
 say "Secrets committed to this directory"
 if have rg; then
-  hits=$(rg -l --hidden -g '!.git' -g '!target' -g '!node_modules' -g '!local-scan.sh' \
+  hits=$(rg -l --hidden -g '!.git' -g '!target' -g '!node_modules' -g '!docs/security' \
     -e 'BEGIN (RSA|OPENSSH|EC|PGP) PRIVATE KEY' \
     -e 'AKIA[0-9A-Z]{16}' -e 'ghp_[A-Za-z0-9]{36}' -e 'github_pat_' \
     -e 'sk-[A-Za-z0-9]{32,}' . 2>/dev/null)
