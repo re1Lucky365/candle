@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/re1Lucky365/yt-sponsor-monitor-hub/schemas/youtube_channel.schema.json",
+  "title": "YouTubeChannelRecord",
+  "type": "object",
+  "required": ["record_id", "channel_id", "pipeline_tag", "ingested_at"],
+  "properties": {
+    "record_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "channel_id": { "type": "string", "minLength": 1 },
+    "channel_title": { "type": "string" },
+    "subscriber_count": { "type": "integer", "minimum": 0 },
+    "sponsor_count": { "type": "integer", "minimum": 0 },
+    "pipeline_tag": { "type": "string", "const": "adpBetty" },
+    "ingested_at": { "type": "string", "format": "date-time" }
+  }
+}

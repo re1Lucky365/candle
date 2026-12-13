@@ -1,0 +1,5 @@
+subject_domain,credential_category,total_credentials,active_count,inactive_count
+hollywood_entertainment,license,1,1,0
+system_operator,master_key,1,1,0
+youtube_channel,badge,1,1,0
+youtube_sponsor,permission,1,1,0
